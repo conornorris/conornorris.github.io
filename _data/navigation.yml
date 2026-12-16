@@ -11,23 +11,27 @@ main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Talks"
-    url: /talks/    
+  - title: "Works in Progress"
+    url: /works-in-progress/
+
+  - title: "Policy Work"
+    url: /policy/
+
+  - title: "Data"
+    url: /data/
+
+  - title: "Media"
+    url: /media/
+
+  - title: "Presentations"
+    url: /talks/
 
   - title: "Teaching"
-    url: /teaching/    
-    
-  - title: "Portfolio"
-    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
+    url: /teaching/
+
   - title: "CV"
     url: /cv/
     
   # - title: "CV"
   #   url: /cv-json/
     
-  - title: "Guide"
-    url: /markdown/
