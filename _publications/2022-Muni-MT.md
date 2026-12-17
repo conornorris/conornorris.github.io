@@ -6,7 +6,8 @@ permalink: /publication/2022-MT-muni
 excerpt: 'Occupational licensing laws are typically passed at the state level, but this paper explores an instance of when licensing is overseen my municipalities. '
 date: 2022-09-29
 venue: 'Working Papers, Department of Economics, West Virginia University.'
-paperurl: '[https://academicpages.github.io/files/paper3.pdf](https://researchrepository.wvu.edu/econ_working-papers/61/)'
+slidesurl: 'https://conornorris.github.io/files/SEA MT OL presentation.pdf'
+paperurl: 'https://researchrepository.wvu.edu/econ_working-papers/61/' 
 citation: 'Deyo, D., K. Ampaabeng, C. Norris, E. Timmons. (2022). &quot;Public Interest or Policy Diffusion: Analyzing the Effects of Massage Therapist Municipal Licensing.&quot; <i>Working Papers, Department of Economics, West Virginia University</i> 61.'
 ---
 
