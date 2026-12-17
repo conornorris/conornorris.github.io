@@ -6,7 +6,7 @@ permalink: /publication/FCLCA
 excerpt: 'In this paper, we investigate the possible effect of the 2004 Fairness to Contact Lens Consumers Act (FCLCA) on the market for vision services by examining state differences in prescription release mandates before 2004. We find that requiring professionals to release prescription information to patients resulted in a 13% reduction in the wages of optometrists. '
 date: 2020-02-20
 venue: 'Journal of Regulatory Economics'
-slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
+slidesurl: 'https://conornorris.github.io/files/FCLCAnorris2019.pdf'
 paperurl: 'https://link.springer.com/article/10.1007/s11149-020-09399-9'
 citation: 'Norris, C. and Timmons, E.J., 2020. &quot;Restoring vision to consumers and competition to the marketplace: analyzing the effects of required prescription release.&quot; <i>Journal of Regulatory Economics</i>, 57(1), pp.1-19.'
 ---
