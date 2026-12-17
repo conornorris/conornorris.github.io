@@ -5,8 +5,8 @@ category: conferences
 permalink: /publication/2021-Man-V-Machine
 excerpt: 'This study compares two databases for state-level occupational licensing laws, with the CSOR database providing specific licensing requirements but being time-intensive, and RegData offering a better overall measure of regulation stringency and complexity across states.'
 date: 2021-03-25
-venue: 'Mercatus Working Paper Series.'
-paperurl: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3812496'
+venue: 'Policy Analytics Symposium.'
+paperurl: 'https://www.mercatus.org/research/working-papers/man-vs-machine'
 citation: 'Norris, Conor and and Edward Timmons. (2021). &quot;Man vs. Machine: A Novel Evaluation of Data Analytics Using Occupational Licensing as a Case Study.&quot; <i>Mercatus Working Paper Series.</i>.'
 ---
 
