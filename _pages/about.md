@@ -15,7 +15,7 @@ My role at the Knee Center bridges traditional academic involves building and sh
 
 I received a Ph.D. in economics from Universidad Francisco Marroquín and an MA in economics from George Mason University. I have published research on labor economics and health economics in journals including the *Journal of Labor Research*, *the Journal of Regulatory Economics*, and *the National Bureau of Economic Research*. I share research by myself and others with state legislators and policymakers, by authoring white papers and providing expert testimony to more than a dozen state legislatures. My commentary appears in the popular press, including media outlets like *The Hill*, *The Chicago Tribune*, *The Houston Chronicle*, and *RealClear Policy*.
 
-A well-known Hawaiian shirt aficionado, I compensate for my immature sense of humor by overdressing most situations. My loves include reading good history books and bad puns, and I’m still bitter that the Star Wars expanded universe is no longer cannon.
+A well-known Hawaiian shirt aficionado, I compensate for my immature sense of humor by overdressing most situations. My loves include reading good history books and making bad puns. I’m still bitter that the Star Wars expanded universe is no longer cannon. I grew up in Williamsport, Pennsylvania, and spent most of my life in the Appalachian mountains. (I change the pronunciation depending on which side of Mason-Dixon line I am.) Recently, I traded the mountains for Wilmington, Delaware. 
 
 
 <div style="display: flex; gap: 1em; flex-wrap: wrap; margin-top: 1.5em;">
