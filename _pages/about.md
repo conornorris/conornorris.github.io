@@ -19,7 +19,7 @@ A well-known Hawaiian shirt aficionado, I compensate for my immature sense of hu
 
 
 <div style="display: flex; gap: 1em; flex-wrap: wrap; margin-top: 1.5em;">
-  <img src="/files/GeorgeMasonUniverstiyGraduation.webp" style="flex: 1; min-width: 250px; height: 300px; object-fit: cover; border-radius: 4px;">
+  <img src="/files/GeorgeMasonUniverstiyGraduation.webp" style="flex: 1; max-width: 450px; height: auto; object-fit: cover; border-radius: 4px;">
 </div>
 
 
