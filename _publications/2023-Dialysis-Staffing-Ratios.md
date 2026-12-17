@@ -3,7 +3,7 @@ title: "Estimating the effect of dialysis staffing ratio regulations on mortalit
 collection: publications
 category: manuscripts
 permalink: /publication/Dialysis-Staffing-Ratios
-excerpt: 'We examine to what extent military spouse licensing reforms increases in labor mobility. For this, we consider the employment of RNs near military bases.'
+excerpt: 'We examine the association between minimum staffing regulations and patient mortality for four states and hospitalizations for two states that implemented these rules.'
 date: 2023-4-13
 venue: 'Hemodialysis International'
 paperurl: 'https://onlinelibrary.wiley.com/doi/full/10.1111/hdi.13085'
