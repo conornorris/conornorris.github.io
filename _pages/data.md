@@ -35,4 +35,4 @@ A panel documenting how Certificate of Need (CON) laws regulated 31 separate cat
 
 A panel dataset of specific supervision and task regulations for dental hygienists in dentist offices and public health settings for all 50 states. The plan is to extend from 2026 back to the 1980s. It is currently under construction and a portion of the dataset is under review. 
 
--**Will share once completed**
+- **Will share once completed**
