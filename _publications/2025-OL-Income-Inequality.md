@@ -1,7 +1,7 @@
 ---
 title: "Analyzing the Effects of Occupational Licensing on Earnings Inequality in the United States."
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/OL-Income-Inequality
 excerpt: 'In this paper, we study dynamic, heterogeneous earnings effects of occupational licensing and draw implications for earnings inequality in the United States.'
 date: 2025-05-05
