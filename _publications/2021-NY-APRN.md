@@ -6,7 +6,6 @@ permalink: /publication/APRN-FPA-and-Medicaid-Spending
 excerpt: 'We identify the effect of changes in NP SOP regulations on total care days. Our results suggest that states should adopt full NP SOP practice environments to realize measurable benefits of expanded NP SOP.'
 date: 2021-06-10
 venue: 'Policy, Politics, & Nursing Practice'
-slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
 paperurl: 'https://journals.sagepub.com/doi/abs/10.1177/15271544211018152'
 citation: 'Timmons, E., Norris, C., Martsolf, L., and Poghosyan, L., 2021. &quot;Estimating the effect of the New York state nurse practitioners modernization act on care received by Medicaid patients.&quot; <i>Policy, Politics, & Nursing Practice</i>., 22(3), pp.212-220.'
 ---
