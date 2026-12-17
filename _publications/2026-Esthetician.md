@@ -6,7 +6,7 @@ permalink: /publication/Esthetician
 excerpt: 'In this paper, I investigate the effects of specific licensing requirements for estheticians on the market for esthetics services using licensing data from the Knee Regulatory Research Center. I find evidence that licensing does not impact establishment location, but longer training program length and more exams are associated with smaller esthetician establishments.'
 date: 2026-12-20
 venue: 'Journal of Regulatory Economics'
-slidesurl: 'https://academicpages.github.io/files/slidesEsth.pdf'
+slidesurl: 'https://conornorris.github.io/files/slidesEsth.pdf'
 paperurl: 'https://link.springer.com/article/10.1007/s11149-026-09534-y'
 citation: 'Norris, C., 2026. &quot;More than Skin Deep: Occupational Licensing for Estheticians and Establishment Growth.&quot; <i>Journal of Regulatory Economics</i>, 70(2).'
 ---
