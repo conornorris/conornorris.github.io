@@ -6,7 +6,7 @@ permalink: /publication/Military-Spouse-RN
 excerpt: 'We examine to what extent military spouse licensing reforms increases in labor mobility. For this, we consider the employment of RNs near military bases.'
 date: 2024-05-29
 venue: 'Journal of Regulatory Economics'
-slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
+slidesurl: 'https://conornorris.github.io/files/Military_RN_slides (1).pdf'
 paperurl: 'https://link.springer.com/article/10.1007/s11149-024-09480-7'
 citation: 'Shakya, S., Plemmons, A., and Norris, C., 2022. &quot;Military Spouse Licensing: A Case Study of Registered Nurses near Military Bases.&quot; <i>Journal of Regulatory Economics</i>., 66(2), pp.135-156.'
 ---
