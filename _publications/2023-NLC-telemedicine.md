@@ -1,5 +1,5 @@
 ---
-title: "The Nurse Licensure Compact's Effect on Telemedicine Usage."
+title: "The Nurse Licensure Compact's Effect on Telemedicine Usage"
 collection: publications
 category: manuscripts
 permalink: /publication/NLC-Telemedicine
