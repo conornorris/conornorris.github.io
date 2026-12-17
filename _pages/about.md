@@ -18,7 +18,9 @@ I received a Ph.D. in economics from Universidad Francisco Marroquín and an MA 
 A well-known Hawaiian shirt aficionado, I compensate for my immature sense of humor by overdressing most situations. My loves include reading good history books and bad puns, and I’m still bitter that the Star Wars expanded universe is no longer cannon.
 
 
-
+<div style="display: flex; gap: 1em; flex-wrap: wrap; margin-top: 1.5em;">
+  <img src="/files/GeorgeMasonUniverstiyGraduation.webp" style="flex: 1; min-width: 250px; height: 300px; object-fit: cover; border-radius: 4px;">
+</div>
 
 
 
