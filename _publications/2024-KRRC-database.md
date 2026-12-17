@@ -6,7 +6,7 @@ permalink: /publication/KRRC-Database
 excerpt: 'We present a new source of data detailing state level occupational licensing requirements for 50 professions.'
 date: 2024-01-09
 venue: 'Journal of Entrepreneurship and Public Policy'
-slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
+slidesurl: 'https://conornorris.github.io/files/CSOR_Data_Slides (1).pdf'
 paperurl: 'https://www.emerald.com/jepp/article-abstract/13/2/182/1233100/Introducing-a-new-state-level-occupational'
 citation: 'Norris, C., Timmons, E., Kelley, E. and Carneal, T., 2024. &quot;Introducing a new state-level occupational licensing requirement database.&quot; <i>Journal of Entrepreneurship and Public Policy</i>, 13(2), pp.182-199.'
 ---
