@@ -6,7 +6,7 @@ permalink: /publication/WA-DH-Initiative
 excerpt: 'This paper examines county‐level support for Initiative 678, which would have allowed dental hygienists to offer cleanings without dentist oversight in public health settings, which has since become a popular reform.'
 date: 2025-11-20
 venue: 'American Journal of Economics and Sociology'
-slidesurl: 'https://academicpages.github.io/files/slides2.pdf'
+slidesurl: 'https://academicpages.github.io/files/WA_Dental_SOP_slides.pdf'
 paperurl: 'https://onlinelibrary.wiley.com/doi/abs/10.1111/ajes.12628'
 citation: 'Norris, C., 2025. &quot;Direct democracy with teeth: the political economy of Washington initiative 678.&quot; <i>American Journal of Economics and Sociology</i>, 84(5), pp.729-736.'
 ---
