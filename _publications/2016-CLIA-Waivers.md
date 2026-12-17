@@ -1,7 +1,7 @@
 ---
 title: "CLIA Waiver Pharmacy Growth: How Does Broadening Scope of Practice Affect the Pharmacist Labor Market?"
 collection: publications
-category: manuscripts
+category: conferences
 permalink: /publication/CLIA-Waivers
 excerpt: 'We estimate the effect that the spread of CLIA waiver pharmacies has had on the labor markets for pharmacists and lab technicians. Our results suggest that pharmacists and lab technicians are able to accommodate basic testing into their existing workload without needing to work more hours.'
 date: 2016-10-18
