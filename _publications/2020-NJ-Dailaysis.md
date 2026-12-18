@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/NJ-Dialysis
 excerpt: 'We utilized a synthetic control estimation to analyze the effect of this rule on patient mortality in New Jersey. We find no evidence that the law affected patient mortality or the number of hospitalizations for Medicare patients in New Jersey.'
+coauthors: 'M. Schemenaur, E. Timmons, and A. Jacob'
 date: 2020-07-22
 venue: 'Seminars in Dialysis'
 paperurl: 'https://onlinelibrary.wiley.com/doi/abs/10.1111/sdi.12905'
