@@ -4,6 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2022-MT-muni
 excerpt: 'Occupational licensing laws are typically passed at the state level, but this paper explores an instance of when licensing is overseen my municipalities. '
+coauthors: 'D. Deyo, K. Ampaabeng, and E. Timmons'
 date: 2022-09-29
 venue: 'Working Papers, Department of Economics, West Virginia University.'
 slidesurl: 'https://conornorris.github.io/files/SEA MT OL presentation.pdf'
