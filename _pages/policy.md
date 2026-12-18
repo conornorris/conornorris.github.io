@@ -65,20 +65,21 @@ My research is used by state legislators, regulators, and policy organizations w
 
 ## Testimony Before State Legislatures
 
-- **2025.** Texas Legislature, House Committee on Public Health. April 14.
+- **2025.** Texas Legislature, House Committee on Public Health. April 14. [Video. Skip to: 2:17:12](https://house.texas.gov/videos/21698)
 - **2025.** Maryland Legislature. February 27.
-- **2025.** North Dakota Legislature. February 21.
+- **2025.** North Dakota Legislature. February 21. [Video. Skip to: 10:17:34](https://video.ndlegis.gov/en/PowerBrowser/PowerBrowserV2/20251015/-1/33126?startposition=20250221105342)
 - **2025.** Wyoming Legislature. February 19.
 - **2025.** Idaho Legislature. February 17.
-- **2025.** Connecticut Legislature, General Law Committee. February 10.
+- **2025.** Connecticut Legislature, General Law Committee. February 10. [Video:](https://youtu.be/b-O0tf22C9M?t=25951)
 - **2025.** Kansas Legislature, Health and Human Services Committee. February 5.
 - **2025.** Wyoming Legislature, Senate Labor, Health and Social Services Committee. January 27.
+- **2024.** Colorado Legislature, House Appropriations Committee. April 30.  
 - **2024.** Hawaii Legislature, House Committee on Health and Homelessness. February 7.
 - **2024.** Washington Legislature, Committee on Appropriations. February 5.
-- **2023.** Ohio Legislature, House Commerce and Labor Committee. March 28.
+- **2023.** Ohio Legislature, House Commerce and Labor Committee. March 28. [Video. Skip to: 55:07](https://ohiochannel.org/programs/ohio-house-commerce-and-labor-committee-3-28-2023)
 - **2023.** New Hampshire Legislature, Senate Executive Departments and Administration Committee. March 14.
-- **2023.** New Hampshire Legislature, House Executive Departments and Administration Committee. February 9.
-- **2023.** New Hampshire Legislature, House Executive Departments and Administration Committee. January 19.
+- **2023.** New Hampshire Legislature, House Executive Departments and Administration Committee. February 9. [Video](https://youtu.be/YNNstaWQuF4?t=17009)
+- **2023.** New Hampshire Legislature, House Executive Departments and Administration Committee. January 19. [Video](https://youtu.be/3jTghu2gL5E?t=17235)
 - **2021.** Maine Legislature, House IDEA Committee. April 8.
 - **2019.** Virginia Department of Health Professions, Telemedicine Working Group. August 5.
 
