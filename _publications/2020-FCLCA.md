@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/FCLCA
 excerpt: 'In this paper, we investigate the possible effect of the 2004 Fairness to Contact Lens Consumers Act (FCLCA) on the market for vision services by examining state differences in prescription release mandates before 2004. We find that requiring professionals to release prescription information to patients resulted in a 13% reduction in the wages of optometrists. '
+coauthors: 'E. Timmons'
 date: 2020-02-20
 venue: 'Journal of Regulatory Economics'
 slidesurl: 'https://conornorris.github.io/files/FCLCAnorris2019.pdf'
