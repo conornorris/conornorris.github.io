@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/Idaho-Case-Study
 excerpt: 'We use data from a 2017 Idaho executive order that required licensing boards to report disciplinary actions against professionals. We analyze the type of enforcement provided by licensing boards.'
+coauthors: 'A. Adams and E. Timmons'
 date: 2024-10-12
 venue: 'Economic Affairs'
 paperurl: 'https://onlinelibrary.wiley.com/doi/abs/10.1111/ecaf.12662'
