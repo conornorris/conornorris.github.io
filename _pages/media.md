@@ -71,7 +71,7 @@ Shorter pieces written during my fellowships with the Independent Institute's Ca
  
 - **2021.** "California COVID-19 Policies Are Still Hurting Students." July 6. [Read](https://www.independent.org/article/2021/07/06/california-hurting-students/)
  
-- **2021.** "What has COVID-19 Really Changed?." May 21. [Read](https://www.independent.org/article/2021/05/21/covid-19-really-changed/)
+- **2021.** "What has COVID-19 Really Changed?" May 21. [Read](https://www.independent.org/article/2021/05/21/covid-19-really-changed/)
  
 - **2021.** "Getting Conned by COVID-19 CON Laws." March 2. [Read](https://www.independent.org/article/2021/03/02/getting-conned-by-covid-19-con-laws/)
  
@@ -93,7 +93,7 @@ Shorter pieces written during my fellowships with the Independent Institute's Ca
  
 - **2022.** "Mississippi's occupational regulation burden." May 18. [Read](https://empowerms.org/mississippis-occupational-regulation-burden/)
  
-- **2022.** "Does occupational licensing protect the public?." May 2. [Read](https://empowerms.org/does-occupational-licensing-protect-the-public-2/)
+- **2022.** "Does occupational licensing protect the public?" May 2. [Read](https://empowerms.org/does-occupational-licensing-protect-the-public-2/)
  
 - **2022.** "The growth of occupational licensing." April 12. [Read](https://empowerms.org/the-growth-of-occupational-licensing/)
  
