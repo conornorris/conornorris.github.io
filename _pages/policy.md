@@ -81,3 +81,5 @@ My research is used by state legislators, regulators, and policy organizations w
 - **2023.** New Hampshire Legislature, House Executive Departments and Administration Committee. January 19.
 - **2021.** Maine Legislature, House IDEA Committee. April 8.
 - **2019.** Virginia Department of Health Professions, Telemedicine Working Group. August 5.
+
+<img src="/images/TX testimony6.png" alt="Describe the photo here" style="max-width: 450px; width: 100%; height: auto; border-radius: 4px; margin-top: 1.5em;">
