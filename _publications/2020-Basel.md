@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/Financial-Crisis
 excerpt: 'This paper was written for a special issue with an awesome undergraduate student of mine who was interested in topics for our Money and Banking course.'
+coauthors: 'M. Benzel (undergraduate student)'
 date: 2020-07-01
 venue: 'Quarterly Journal of Finance and Accounting'
 paperurl: 'https://www.jstor.org/stable/27159068?seq=1'
