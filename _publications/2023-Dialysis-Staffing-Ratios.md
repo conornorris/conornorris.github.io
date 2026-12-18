@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/Dialysis-Staffing-Ratios
 excerpt: 'We examine the association between minimum staffing regulations and patient mortality for four states and hospitalizations for two states that implemented these rules.'
+coauthors: 'A. Jacob and E. Timmons'
 date: 2023-4-13
 venue: 'Hemodialysis International'
 paperurl: 'https://onlinelibrary.wiley.com/doi/full/10.1111/hdi.13085'
