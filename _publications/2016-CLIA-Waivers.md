@@ -4,6 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/CLIA-Waivers
 excerpt: 'We estimate the effect that the spread of CLIA waiver pharmacies has had on the labor markets for pharmacists and lab technicians. Our results suggest that pharmacists and lab technicians are able to accommodate basic testing into their existing workload without needing to work more hours.'
+coauthors: 'E. Timmons'
 date: 2016-10-18
 venue: 'Mercatus Center Working Paper'
 paperurl: 'https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3191398'
