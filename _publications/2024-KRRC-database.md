@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/KRRC-Database
 excerpt: 'We present a new source of data detailing state level occupational licensing requirements for 50 professions.'
+coauthors: 'E. Timmons, E. Kelley, and T. Carneal'
 date: 2024-01-09
 venue: 'Journal of Entrepreneurship and Public Policy'
 slidesurl: 'https://conornorris.github.io/files/CSOR_Data_Slides (1).pdf'
