@@ -4,6 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/OL-Income-Inequality
 excerpt: 'In this paper, we study dynamic, heterogeneous earnings effects of occupational licensing and draw implications for earnings inequality in the United States.'
+coauthors: 'K. Bae, M. Kleiner, and E. Timmons'
 date: 2025-05-05
 venue: 'NBER Working Paper Series'
 paperurl: 'https://www.nber.org/papers/w33732'
