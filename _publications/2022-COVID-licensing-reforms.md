@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/Potential-Licensing-Reforms
 excerpt: 'We rank six alternatives currently being considered to address the primary care shortage from most to least effective.'
+coauthors: 'E. Timmons'
 date: 2022-12-01
 venue: 'Health Policy OPEN'
 paperurl: 'https://www.sciencedirect.com/science/article/pii/S2590229621000332?__cf_chl_tk=SGy0rquIwmpZZE_Cps9revJAZDSnE4wVGt73zgV5_0Y-1791227787-1.0.1.1-4Kjnh63VPJ.swFd9LEThcG_6HH10XF65p5PRm_vAq18'
