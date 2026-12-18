@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Teaching Assistant in the John Chambers College of Business and Economics at West Virginia University and the Director of Labor at the Knee Regulatory Research Center. I am also a Labor Policy Fellow with the Archbridge Institute.
+I am a Teaching Assistant in the John Chambers College of Business and Economics at West Virginia University and the Director of Labor Research at the Knee Regulatory Research Center. I am also a Labor Policy Fellow with the Archbridge Institute.
 
 My research interests lie in the causes and consequences of occupational regulation. I use public choice theory as a lens to explore how occupational licensing laws and reforms are designed and spread between states. Much of my research uses applied microeconomics to examine how state regulations shape labor markets, with a focus on occupational licensing, healthcare scope of practice, and Certificate of Need laws. 
 
