@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/Nurse-Licensure-Compact-and-Mobility
 excerpt: 'We examine to what extent relaxing occupational licensing results in labor mobility. For this, we consider the case of the Nurse Licensure Compact (NLC).'
+coauthors: 'S. Shakya and S. Ghosh'
 date: 2022-06-10
 venue: 'Journal of Labor Research'
 paperurl: 'https://link.springer.com/article/10.1007/s12122-022-09333-2'
