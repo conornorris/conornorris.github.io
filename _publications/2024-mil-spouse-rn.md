@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/Military-Spouse-RN
 excerpt: 'We examine to what extent military spouse licensing reforms increases in labor mobility. For this, we consider the employment of RNs near military bases.'
+coauthors: 'S. Shakya and A. Plemmons'
 date: 2024-05-29
 venue: 'Journal of Regulatory Economics'
 slidesurl: 'https://conornorris.github.io/files/Military_RN_slides (1).pdf'
