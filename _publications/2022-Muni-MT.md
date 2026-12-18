@@ -3,7 +3,7 @@ title: "Public Interest or Policy Diffusion: Analyzing the Effects of Massage Th
 collection: publications
 category: conferences
 permalink: /publication/2022-MT-muni
-excerpt: 'Occupational licensing laws are typically passed at the state level, but this paper explores an instance of when licensing is overseen my municipalities. '
+excerpt: 'Occupational licensing laws are typically passed at the state level, but this paper explores an instance of when licensing is overseen by municipalities. '
 coauthors: 'D. Deyo, K. Ampaabeng, and E. Timmons'
 date: 2022-09-29
 venue: 'Working Papers, Department of Economics, West Virginia University.'
