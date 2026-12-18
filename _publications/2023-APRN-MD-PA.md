@@ -4,6 +4,7 @@ collection: publications
 category: manuscripts
 permalink: /publication/APRN-MD-PA
 excerpt: 'We employ a border county comparison between Maryland and Pennsylvania to explore the effects of full practice authority (FPA), focusing on the number of professionals and health outcomes for patients.'
+coauthors: 'K. Bae, S. Shakya, and E. Timmons'
 date: 2023-11-20
 venue: 'Policy, Politics, & Nursing Practice'
 paperurl: 'https://journals.sagepub.com/doi/abs/10.1177/15271544231212155'
