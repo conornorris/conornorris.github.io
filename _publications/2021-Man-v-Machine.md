@@ -4,6 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2021-Man-V-Machine
 excerpt: 'This study compares two databases for state-level occupational licensing laws, with the CSOR database providing specific licensing requirements but being time-intensive, and RegData offering a better overall measure of regulation stringency and complexity across states.'
+coauthors: 'E. Timmons'
 date: 2021-03-25
 venue: 'Policy Analytics Symposium.'
 paperurl: 'https://www.mercatus.org/research/working-papers/man-vs-machine'
